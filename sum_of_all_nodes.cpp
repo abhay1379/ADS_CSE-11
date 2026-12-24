@@ -15,7 +15,7 @@ class Tree{
 };
 int sum_of_node(Tree* root){
     if(root==nullptr){
-        return 0;
+      return 0;
     }
     return root->data + sum_of_node(root->left) +  sum_of_node(root->right);
     
