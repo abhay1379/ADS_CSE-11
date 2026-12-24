@@ -3,7 +3,7 @@ using namespace std;
 
 void towerOfHanoi(int n, char fromRod, char toRod,char auxRod){
     if (n == 0) {
-        return;
+      return;
     }
     towerOfHanoi(n - 1, fromRod, auxRod, toRod);
     cout << "Disk " << n << " moved from " << fromRod
