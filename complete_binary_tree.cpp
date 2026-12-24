@@ -1,5 +1,6 @@
 // program to find if the given binary tree is complete 
 #include<iostream>
+#include<queue>
 using namespace std;
 
 class Tree{
