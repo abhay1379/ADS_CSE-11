@@ -28,7 +28,7 @@ class Tree {
 
     void DFS(Node* ptr) {
         if (ptr == nullptr)
-            return;
+             return;
 
         cout << ptr->data << " ";
         DFS(ptr->left);
