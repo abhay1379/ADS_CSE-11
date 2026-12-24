@@ -27,7 +27,7 @@ int main(){
     for(int i=0; i<q.length(); i++){
         char ch = q[i];
         if(isalnum(ch)){
-            p+=ch;
+          p+=ch;
 
         }else if(ch=='('){
             s.push(ch);
