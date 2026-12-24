@@ -1,7 +1,5 @@
 #include <iostream>
-#include <vector>
 using namespace std;
-
 int binary_search(vector <int> arr,int beg,int end,int item){
     if(beg>end){
         return -1;

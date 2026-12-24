@@ -1,39 +1,35 @@
-#include<iostream>
+#include <iostream>
+#include <vector>
+
 using namespace std;
 
-int partition(int arr[],int start,int end){
-    int pos=start;
-    for(int i=start;i<=end;i++){
-        if(arr[i]<=arr[end]){
-          swap(arr[i],arr[pos]);
-           pos++;
+int partition(vector<int>& arr, int low, int high) {
+    int pivot = arr[high];
+    int i = low - 1;
+    for (int j = low; j <= high - 1; j++) {
+        if (arr[j] < pivot) {
+            i++;
+            swap(arr[i], arr[j]);
         }
     }
-    return pos-1;
+    swap(arr[i + 1], arr[high]);
+    return i + 1;
 }
 
-void quicksort(int arr[],int start,int end){
-
-    if(start>=end)
-     return;
-
-    int pivot=partition(arr,start,end);
-
-    quicksort(arr,start,pivot-1);   // left partition
-    quicksort(arr,pivot+1,end);     // right partition
-
+void quickSort(vector<int>& arr, int low, int high) {
+    if (low < high) {
+        int pi = partition(arr, low, high);
+        quickSort(arr, low, pi - 1);
+        quickSort(arr, pi + 1, high);
+    }
 }
-int main(){
-    int n;
-    cin>>n;
-    int arr[n];
-    for(int i=0;i<n;i++){
-        cin>>arr[i];
-    }
-    quicksort(arr,0,n-1);
 
-    for(int i=0;i<n;i++){
-        cout<<arr[i]<<" ";
+int main() {
+    vector<int> arr = {10, 7, 8, 9, 1, 5};
+    quickSort(arr, 0, arr.size() - 1);
+    for (int x : arr) {
+        cout << x << " ";
     }
+    cout << "\n";
     return 0;
 }
