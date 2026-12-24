@@ -2,7 +2,7 @@
 using namespace std;
 int gcd(int n, int m){
     if(m==0){
-        return n;
+      return n;
     }
     return gcd(m,n%m);
 }
