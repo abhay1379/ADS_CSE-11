@@ -18,7 +18,7 @@ struct Node {
 
 void postorder(Node* root) {
     if (root == nullptr)
-        return;
+      return;
 
     postorder(root->left);
     postorder(root->right);
