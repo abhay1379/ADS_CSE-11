@@ -46,7 +46,7 @@ void BFS()
 
 int main() {
     tree<char> t;
-    cout << "BFS Traversal: ";
+    cout <<"BFS Traversal: ";
     t.BFS();
     return 0;
 }
