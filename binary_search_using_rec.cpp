@@ -1,6 +1,7 @@
 #include <iostream>
+#include <vector>
 using namespace std;
-int binary_search(vector <int> arr,int beg,int end,int item){
+int binary_search(vector <int> arr , int beg , int end , int item){
     if(beg>end){
         return -1;
     }
@@ -10,6 +11,7 @@ int binary_search(vector <int> arr,int beg,int end,int item){
     }
     if(item<arr[mid])
     return binary_search(arr,beg,mid-1,item);
+
    return binary_search(arr,mid+1,end,item);
 }
 
@@ -19,6 +21,6 @@ int main(){
     int end = v.size()-1;
     int target ;
     cin>>target;
-    cout<<binary_search(v, st,end, target);\
+    cout<<binary_search(v, st,end, target);
     return 0;
 }
