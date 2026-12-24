@@ -17,7 +17,7 @@ struct Node {
 
 void inorder(Node* root) {
     if (root == nullptr)
-        return;
+       return;
 
     inorder(root->left);
     cout << root->data << " ";
