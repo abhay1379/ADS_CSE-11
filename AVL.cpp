@@ -16,8 +16,8 @@ using namespace std;
 
  int height(Node* root) {
     if (root == NULL)
-        return 0;
-    return root->height;
+       return 0;
+  return root->height;
 }
 
 int getBalance(Node* root) {
