@@ -13,7 +13,7 @@ struct Node {
 
 int countLeaf(Node* root) {
     if (root == nullptr) {
-        return 0;
+       return 0;
     }
     if (root->l == nullptr && root->r == nullptr) {
         return 1;
