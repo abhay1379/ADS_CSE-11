@@ -45,7 +45,7 @@ void traverse(){
     }
     for(int i=top; i>=0; i--){
         
-        cout<<st[i]<<endl;
+       cout<<st[i]<<endl;
     }
 }
 int main(){
