@@ -18,7 +18,7 @@ struct Node {
 
 void preorder(Node* root) {
     if (root == nullptr)
-        return;
+      return;
 
     cout << root->data << " ";
     preorder(root->left);
